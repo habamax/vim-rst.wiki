@@ -3,7 +3,9 @@ Auto adjust section delimiters
 
 *add a gif here*
 
-Add to ``~/.vim/after/ftplugin/rst.vim``::
+Add to ``~/.vim/after/ftplugin/rst.vim``:
+
+.. code:: vim
 
     func! s:section_delimiter_adjust() abort
         let section_delim = '^\([=`:."' . "'" . '~^_*+#-]\)\1*$'
