@@ -32,3 +32,9 @@ Generate PDF using chrome web browser
 =====================================
 
 TBD
+
+
+Preview html version in web browser
+===================================
+
+TBD, include snippet from https://github.com/habamax/vim-rst/issues/5
