@@ -1,7 +1,8 @@
 Auto adjust section delimiters
 ==============================
 
-*add a gif here*
+.. image:: https://user-images.githubusercontent.com/234774/141430391-d5e3d3fc-3027-4334-8d30-79760282e788.gif
+
 
 Add to ``~/.vim/after/ftplugin/rst.vim``:
 
