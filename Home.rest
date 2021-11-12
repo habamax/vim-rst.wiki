@@ -28,3 +28,7 @@ Add to ``~/.vim/after/ftplugin/rst.vim``:
     augroup END
 
 
+Generate PDF using chrome web browser
+=====================================
+
+TBD
