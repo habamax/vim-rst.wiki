@@ -37,7 +37,7 @@ TBD
 Preview html version in web browser
 ===================================
 
-With `:make` one can generate HTML file with the same name and in the same
+With ``:make`` one can generate HTML file with the same name and in the same
 directory as source reST file.
 
 That is usually enough for me, I have a mapping to open said generated
@@ -48,7 +48,7 @@ directory. The next snippet is from https://github.com/habamax/vim-rst/issues/5.
 
 It creates a buffer local command ``RSTView`` that generates an HTML for the
 current reST file in temporary directory and opens it using default OS web
-browser:
+browser, add to ``~/.vim/after/ftplugin/rst.vim``:
 
 .. code:: vim
 
