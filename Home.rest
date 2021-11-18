@@ -70,7 +70,7 @@ Add to ``~/.vim/after/ftplugin/rst.vim``:
       endtry
   endfunc
 
-  " NOTE: change chrome executable to what you have in you system.
+  " NOTE: change chrome executable to what you have in your system.
   command -buffer Rst2Pdf make | exe s:OSexe(printf('"%s" %s %s "%s"',
         \ 'C:/Program Files/Google/Chrome/Application/chrome.exe',
         \ '--headless --disable-gpu --print-to-pdf-no-header',
