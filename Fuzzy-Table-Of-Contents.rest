@@ -22,6 +22,7 @@ Create a file ``~/.vim/autoload/popup.vim`` and put following there.
 
 .. code:: vim
 
+  vim9script
   export def FilterMenu(title: string, items: list<any>, Callback: func(any, string), Setup: func(number) = null_function, close_on_bs: bool = false)
       if empty(prop_type_get('FilterMenuMatch'))
           hi def link FilterMenuMatch Constant
