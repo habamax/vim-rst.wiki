@@ -1,7 +1,7 @@
 
 - `Fuzzy Table Of Contents`_ for Vim9
 
-.. _Fuzzy Table Of Contents: FuzzyTableOfContents.rest
+.. _Fuzzy Table Of Contents: FuzzyTableOfContents
 
 
 Auto adjust section delimiters
