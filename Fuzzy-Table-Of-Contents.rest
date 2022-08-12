@@ -1,3 +1,18 @@
 .. image:: images/vim-rst-toc.gif
 
+I have come up with a wrapper function that can accept
 
+- a title;
+
+- a list of things;
+
+- a handler.
+
+This function, `FilterMenu`_, shows popup with a *list of things* and lets user
+narrow it down to a specific list element. Then on :kbd:`Enter` handler process
+the selected element.
+
+
+
+.. _FilterMenu::
+  https://github.com/habamax/.vim/blob/e9cf853742174f44b6e33f7e84d44947eb7a84a9/autoload/popup.vim#L50
