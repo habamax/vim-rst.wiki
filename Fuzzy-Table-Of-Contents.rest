@@ -14,5 +14,4 @@ the selected element.
 
 
 
-.. _FilterMenu::
-  https://github.com/habamax/.vim/blob/e9cf853742174f44b6e33f7e84d44947eb7a84a9/autoload/popup.vim#L50
+.. _FilterMenu: https://github.com/habamax/.vim/blob/e9cf853742174f44b6e33f7e84d44947eb7a84a9/autoload/popup.vim#L50
