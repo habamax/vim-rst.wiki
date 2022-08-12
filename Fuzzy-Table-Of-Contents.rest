@@ -191,4 +191,9 @@ launch Table Of Contents.
 
 Don't forget to restart vim, have fun!
 
+PS, you can have the `same for the markdown`_...
+
+
+
 .. _FilterMenu: https://github.com/habamax/.vim/blob/e9cf853742174f44b6e33f7e84d44947eb7a84a9/autoload/popup.vim#L50
+.. _same for the markdown: https://github.com/habamax/.vim/blob/e9cf853742174f44b6e33f7e84d44947eb7a84a9/after/ftplugin/markdown.vim#L11-L40
