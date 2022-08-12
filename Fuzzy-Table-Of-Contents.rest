@@ -189,7 +189,9 @@ Create a file ``~/.vim/after/ftplugin/rst.vim`` and put follwing there:
 Instead of the last line ``nnoremap <buffer> ...`` use your own mapping to
 launch Table Of Contents.
 
-Don't forget to restart vim, have fun!
+Don't forget to restart vim.
+
+Have fun!
 
 PS, you can have the `same for the markdown`_...
 
