@@ -1,8 +1,5 @@
-################################################################################
-                           Vim ReStructuredText Wiki
-################################################################################
 
-.. image:: images\vim-rst-toc.gif
+.. image:: images/vim-rst-toc.gif
 
 
 Auto adjust section delimiters
