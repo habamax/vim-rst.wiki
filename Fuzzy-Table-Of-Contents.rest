@@ -16,10 +16,11 @@ So you need to find all Sections/Headings and provide it to that function...
 
 **ONLY FOR VIM9+**
 
+
 Put the FilterMenu into your config
 ===================================
 
-Create a file ``~/.vim/autoload/popup.vim`` and put following there.
+Create a file ``~/.vim/autoload/popup.vim`` and put following there:
 
 .. code:: vim
 
@@ -134,6 +135,11 @@ Create a file ``~/.vim/autoload/popup.vim`` and put following there.
       endif
   enddef
 
+
+The TOC function and a mapping
+==============================
+
+tbd
 
 
 .. _FilterMenu: https://github.com/habamax/.vim/blob/e9cf853742174f44b6e33f7e84d44947eb7a84a9/autoload/popup.vim#L50
