@@ -1,5 +1,8 @@
 
-.. image:: images/vim-rst-toc.gif
+- |fuzzy|_ for Vim9
+
+.. |fuzzy| replace:: Fuzzy Table Of Contents
+.. _fuzzy:: Fuzzy Table Of Contents.rest
 
 
 Auto adjust section delimiters
