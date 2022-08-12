@@ -9,7 +9,7 @@ I have come up with a wrapper function that can accept
 - a handler.
 
 This function, `FilterMenu`_, shows popup with a *list of things* and lets user
-narrow it down to a specific list element. Then on :kbd:`Enter` handler process
+narrow it down to a specific list element. Then on :kbd:`Enter`, handler process
 the selected element.
 
 So you need to find all Sections/Headings and provide it to that function...
